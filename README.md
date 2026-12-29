@@ -7,7 +7,7 @@ Android 8.0 及以上。点下面的安装包即可下载，无需登录或配�
 | 应用 | 版本 | 安装包 | 备用下载 | 说明 |
 | --- | --- | --- | --- | --- |
 | 听风麻将 | 1.8.1 | [下载 APK](https://raw.githubusercontent.com/loklam666/river-tingfeng-releases/main/packages/tingfeng/1.8.1/TingFeng-1.8.1.apk) | [GitHub Releases](https://github.com/loklam666/river-tingfeng-releases/releases/latest/download/TingFeng-1.8.1.apk) | [本版说明](./packages/tingfeng/1.8.1/) |
-| RiverLab 扑克 | 1.8.1 | [下载 APK](https://raw.githubusercontent.com/loklam666/river-tingfeng-releases/main/packages/riverlab/1.8.1/RiverLab-1.8.1.apk) | [GitHub Releases](https://github.com/loklam666/river-tingfeng-releases/releases/latest/download/RiverLab-1.8.1.apk) | [本版说明](./packages/riverlab/1.8.1/) |
+| RiverLab 扑克 | 1.9.0 | [下载 APK](https://raw.githubusercontent.com/loklam666/river-tingfeng-releases/main/packages/riverlab/1.9.0/RiverLab-1.9.0.apk) | [GitHub Releases](https://github.com/loklam666/river-tingfeng-releases/releases/latest/download/RiverLab-1.9.0.apk) | [本版说明](./packages/riverlab/1.9.0/) |
 
 从 1.8.0 或更早版本更新，请在系统「下载」中点开已下载的 APK，直接覆盖安装，不要先卸载。旧版检查受限时可从上方任选一个入口下载。
 
